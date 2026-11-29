@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" fill="none" role="img" aria-labelledby="t d">
 <title id="t">프로젝트별 주간 커밋</title>
-<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 130, UMC 11th · Web 79, UMC 10th · Web 28</desc>
+<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 136, UMC 11th · Web 79, UMC 10th · Web 28</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -19,179 +19,183 @@
 </style>
 <rect x="0.5" y="0.5" width="879" height="213" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="36" class="label">COMMITS BY PROJECT</text>
-<text x="856" y="36" text-anchor="end" class="note">한 칸 = 한 주 · 최근 38주</text>
+<text x="856" y="36" text-anchor="end" class="note">한 칸 = 한 주 · 최근 39주</text>
 <text x="236" y="64" class="faint" font-size="10.5">3월</text>
-<text x="296" y="64" class="faint" font-size="10.5">4월</text>
-<text x="356" y="64" class="faint" font-size="10.5">5월</text>
-<text x="431" y="64" class="faint" font-size="10.5">6월</text>
-<text x="491" y="64" class="faint" font-size="10.5">7월</text>
-<text x="551" y="64" class="faint" font-size="10.5">8월</text>
-<text x="626" y="64" class="faint" font-size="10.5">9월</text>
-<text x="686" y="64" class="faint" font-size="10.5">10월</text>
-<text x="746" y="64" class="faint" font-size="10.5">11월</text>
+<text x="294.46" y="64" class="faint" font-size="10.5">4월</text>
+<text x="352.92" y="64" class="faint" font-size="10.5">5월</text>
+<text x="426" y="64" class="faint" font-size="10.5">6월</text>
+<text x="484.46" y="64" class="faint" font-size="10.5">7월</text>
+<text x="542.92" y="64" class="faint" font-size="10.5">8월</text>
+<text x="616" y="64" class="faint" font-size="10.5">9월</text>
+<text x="674.46" y="64" class="faint" font-size="10.5">10월</text>
+<text x="732.92" y="64" class="faint" font-size="10.5">11월</text>
 <circle cx="29" cy="88" r="5" fill="#3178c6"/>
 <text x="42" y="92.5" class="fg" font-size="13">PicTree · Frontend</text>
-<rect x="236" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="251" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="266" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="281" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="296" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="311" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="326" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="341" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="356" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="371" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="386" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="401" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="416" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="431" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="446" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="461" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="476" y="82" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:224ms"><title>2026-06-28 주: 3 commits</title></rect>
-<rect class="fade" x="491" y="82" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:238ms"><title>2026-07-05 주: 11 commits</title></rect>
-<rect class="fade" x="506" y="82" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:252ms"><title>2026-07-12 주: 4 commits</title></rect>
-<rect class="fade" x="521" y="82" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:266ms"><title>2026-07-19 주: 10 commits</title></rect>
-<rect class="fade" x="536" y="82" width="12" height="12" rx="2.5" fill="#216e39" style="animation-delay:280ms"><title>2026-07-26 주: 65 commits</title></rect>
-<rect class="fade" x="551" y="82" width="12" height="12" rx="2.5" fill="#216e39" style="animation-delay:294ms"><title>2026-08-02 주: 74 commits</title></rect>
-<rect class="fade" x="566" y="82" width="12" height="12" rx="2.5" fill="#30a14e" style="animation-delay:308ms"><title>2026-08-09 주: 46 commits</title></rect>
-<rect class="fade" x="581" y="82" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:322ms"><title>2026-08-16 주: 12 commits</title></rect>
-<rect x="596" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="611" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="626" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="641" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="656" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="671" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="686" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="701" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="716" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="731" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="746" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="761" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="776" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="791" y="82" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
+<rect x="236" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="250.62" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="265.23" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="279.85" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="294.46" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="309.08" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="323.69" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="338.31" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="352.92" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="367.54" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="382.15" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="396.77" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="411.38" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="426" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="440.62" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="455.23" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="469.85" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:224ms"><title>2026-06-28 주: 3 commits</title></rect>
+<rect class="fade" x="484.46" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#40c463" style="animation-delay:238ms"><title>2026-07-05 주: 11 commits</title></rect>
+<rect class="fade" x="499.08" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:252ms"><title>2026-07-12 주: 4 commits</title></rect>
+<rect class="fade" x="513.69" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#40c463" style="animation-delay:266ms"><title>2026-07-19 주: 10 commits</title></rect>
+<rect class="fade" x="528.31" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#216e39" style="animation-delay:280ms"><title>2026-07-26 주: 65 commits</title></rect>
+<rect class="fade" x="542.92" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#216e39" style="animation-delay:294ms"><title>2026-08-02 주: 74 commits</title></rect>
+<rect class="fade" x="557.54" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#30a14e" style="animation-delay:308ms"><title>2026-08-09 주: 46 commits</title></rect>
+<rect class="fade" x="572.15" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#40c463" style="animation-delay:322ms"><title>2026-08-16 주: 12 commits</title></rect>
+<rect x="586.77" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="601.38" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="616" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="630.62" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="645.23" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="659.85" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="674.46" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="689.08" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="703.69" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="718.31" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="732.92" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="747.54" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="762.15" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="776.77" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="791.38" y="82.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
 <text x="856" y="92.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">225</text>
 <circle cx="29" cy="112" r="5" fill="#A97BFF"/>
 <text x="42" y="116.5" class="fg" font-size="13">RouteAlarm · Android</text>
-<rect x="236" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="251" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="266" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="281" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="296" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="311" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="326" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="341" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="356" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="371" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="386" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="401" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="416" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="431" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="446" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="461" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="476" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="491" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="506" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="521" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="536" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="551" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="566" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="581" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="596" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="611" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="626" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="641" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="656" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="671" y="106" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:406ms"><title>2026-09-27 주: 14 commits</title></rect>
-<rect x="686" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="701" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="716" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="731" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="746" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="761" y="106" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:490ms"><title>2026-11-08 주: 7 commits</title></rect>
-<rect x="776" y="106" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="791" y="106" width="12" height="12" rx="2.5" fill="#216e39" style="animation-delay:518ms"><title>2026-11-22 주: 109 commits</title></rect>
-<text x="856" y="116.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">130</text>
+<rect x="236" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="250.62" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="265.23" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="279.85" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="294.46" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="309.08" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="323.69" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="338.31" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="352.92" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="367.54" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="382.15" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="396.77" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="411.38" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="426" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="440.62" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="455.23" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="469.85" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="484.46" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="499.08" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="513.69" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="528.31" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="542.92" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="557.54" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="572.15" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="586.77" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="601.38" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="616" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="630.62" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="645.23" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="659.85" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#40c463" style="animation-delay:406ms"><title>2026-09-27 주: 14 commits</title></rect>
+<rect x="674.46" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="689.08" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="703.69" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="718.31" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="732.92" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="747.54" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:490ms"><title>2026-11-08 주: 7 commits</title></rect>
+<rect x="762.15" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="776.77" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#216e39" style="animation-delay:518ms"><title>2026-11-22 주: 115 commits</title></rect>
+<rect x="791.38" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<text x="856" y="116.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">136</text>
 <circle cx="29" cy="136" r="5" fill="#3178c6"/>
 <text x="42" y="140.5" class="fg" font-size="13">UMC 11th · Web</text>
-<rect x="236" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="251" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="266" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="281" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="296" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="311" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="326" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="341" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="356" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="371" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="386" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="401" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="416" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="431" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="446" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="461" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="476" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="491" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="506" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="521" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="536" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="551" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="566" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="581" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="596" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="611" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="626" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="641" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:378ms"><title>2026-09-13 주: 5 commits</title></rect>
-<rect class="fade" x="656" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:392ms"><title>2026-09-20 주: 1 commits</title></rect>
-<rect class="fade" x="671" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:406ms"><title>2026-09-27 주: 2 commits</title></rect>
-<rect class="fade" x="686" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:420ms"><title>2026-10-04 주: 4 commits</title></rect>
-<rect class="fade" x="701" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:434ms"><title>2026-10-11 주: 4 commits</title></rect>
-<rect x="716" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="731" y="130" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="746" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:476ms"><title>2026-11-01 주: 6 commits</title></rect>
-<rect class="fade" x="761" y="130" width="12" height="12" rx="2.5" fill="#30a14e" style="animation-delay:490ms"><title>2026-11-08 주: 34 commits</title></rect>
-<rect class="fade" x="776" y="130" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:504ms"><title>2026-11-15 주: 21 commits</title></rect>
-<rect class="fade" x="791" y="130" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:518ms"><title>2026-11-22 주: 2 commits</title></rect>
+<rect x="236" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="250.62" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="265.23" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="279.85" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="294.46" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="309.08" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="323.69" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="338.31" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="352.92" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="367.54" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="382.15" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="396.77" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="411.38" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="426" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="440.62" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="455.23" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="469.85" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="484.46" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="499.08" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="513.69" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="528.31" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="542.92" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="557.54" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="572.15" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="586.77" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="601.38" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="616" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="630.62" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:378ms"><title>2026-09-13 주: 5 commits</title></rect>
+<rect class="fade" x="645.23" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:392ms"><title>2026-09-20 주: 1 commits</title></rect>
+<rect class="fade" x="659.85" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:406ms"><title>2026-09-27 주: 2 commits</title></rect>
+<rect class="fade" x="674.46" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:420ms"><title>2026-10-04 주: 4 commits</title></rect>
+<rect class="fade" x="689.08" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:434ms"><title>2026-10-11 주: 4 commits</title></rect>
+<rect x="703.69" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="718.31" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="732.92" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:476ms"><title>2026-11-01 주: 6 commits</title></rect>
+<rect class="fade" x="747.54" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#30a14e" style="animation-delay:490ms"><title>2026-11-08 주: 34 commits</title></rect>
+<rect class="fade" x="762.15" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#40c463" style="animation-delay:504ms"><title>2026-11-15 주: 21 commits</title></rect>
+<rect class="fade" x="776.77" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:518ms"><title>2026-11-22 주: 2 commits</title></rect>
+<rect x="791.38" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
 <text x="856" y="140.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">79</text>
 <circle cx="29" cy="160" r="5" fill="#3178c6"/>
 <text x="42" y="164.5" class="fg" font-size="13">UMC 10th · Web</text>
-<rect x="236" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="251" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:14ms"><title>2026-03-15 주: 3 commits</title></rect>
-<rect class="fade" x="266" y="154" width="12" height="12" rx="2.5" fill="#40c463" style="animation-delay:28ms"><title>2026-03-22 주: 7 commits</title></rect>
-<rect class="fade" x="281" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:42ms"><title>2026-03-29 주: 2 commits</title></rect>
-<rect class="fade" x="296" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:56ms"><title>2026-04-05 주: 1 commits</title></rect>
-<rect x="311" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="326" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="341" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:98ms"><title>2026-04-26 주: 2 commits</title></rect>
-<rect class="fade" x="356" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:112ms"><title>2026-05-03 주: 2 commits</title></rect>
-<rect class="fade" x="371" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:126ms"><title>2026-05-10 주: 3 commits</title></rect>
-<rect class="fade" x="386" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:140ms"><title>2026-05-17 주: 3 commits</title></rect>
-<rect class="fade" x="401" y="154" width="12" height="12" rx="2.5" fill="#9be9a8" style="animation-delay:154ms"><title>2026-05-24 주: 5 commits</title></rect>
-<rect x="416" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="431" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="446" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="461" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="476" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="491" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="506" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="521" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="536" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="551" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="566" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="581" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="596" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="611" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="626" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="641" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="656" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="671" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="686" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="701" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="716" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="731" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="746" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="761" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="776" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
-<rect x="791" y="154" width="12" height="12" rx="2.5" fill="#ebedf0"></rect>
+<rect x="236" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="250.62" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:14ms"><title>2026-03-15 주: 3 commits</title></rect>
+<rect class="fade" x="265.23" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:28ms"><title>2026-03-22 주: 7 commits</title></rect>
+<rect class="fade" x="279.85" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:42ms"><title>2026-03-29 주: 2 commits</title></rect>
+<rect class="fade" x="294.46" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:56ms"><title>2026-04-05 주: 1 commits</title></rect>
+<rect x="309.08" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="323.69" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect class="fade" x="338.31" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:98ms"><title>2026-04-26 주: 2 commits</title></rect>
+<rect class="fade" x="352.92" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:112ms"><title>2026-05-03 주: 2 commits</title></rect>
+<rect class="fade" x="367.54" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:126ms"><title>2026-05-10 주: 3 commits</title></rect>
+<rect class="fade" x="382.15" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:140ms"><title>2026-05-17 주: 3 commits</title></rect>
+<rect class="fade" x="396.77" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#9be9a8" style="animation-delay:154ms"><title>2026-05-24 주: 5 commits</title></rect>
+<rect x="411.38" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="426" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="440.62" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="455.23" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="469.85" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="484.46" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="499.08" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="513.69" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="528.31" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="542.92" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="557.54" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="572.15" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="586.77" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="601.38" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="616" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="630.62" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="645.23" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="659.85" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="674.46" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="689.08" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="703.69" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="718.31" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="732.92" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="747.54" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="762.15" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="776.77" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
+<rect x="791.38" y="154.19" width="11.62" height="11.62" rx="2.5" fill="#ebedf0"></rect>
 <text x="856" y="164.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">28</text>
 <text x="24" y="195" class="faint" font-size="11.5">공개 저장소 기준</text>
 <text x="856" y="195" text-anchor="end" class="faint" font-size="11.5">More</text>
