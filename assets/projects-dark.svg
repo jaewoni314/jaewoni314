@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" fill="none" role="img" aria-labelledby="t d">
 <title id="t">프로젝트별 주간 커밋</title>
-<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 136, UMC 11th · Web 79, UMC 10th · Web 28</desc>
+<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 145, UMC 11th · Web 79, UMC 10th · Web 28</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -111,8 +111,8 @@
 <rect class="fade" x="747.54" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#0e4429" style="animation-delay:490ms"><title>2026-11-08 주: 7 commits</title></rect>
 <rect x="762.15" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#161b22"></rect>
 <rect class="fade" x="776.77" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#39d353" style="animation-delay:518ms"><title>2026-11-22 주: 115 commits</title></rect>
-<rect x="791.38" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#161b22"></rect>
-<text x="856" y="116.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">136</text>
+<rect class="fade" x="791.38" y="106.19" width="11.62" height="11.62" rx="2.5" fill="#006d32" style="animation-delay:532ms"><title>2026-11-29 주: 9 commits</title></rect>
+<text x="856" y="116.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">145</text>
 <circle cx="29" cy="136" r="5" fill="#3178c6"/>
 <text x="42" y="140.5" class="fg" font-size="13">UMC 11th · Web</text>
 <rect x="236" y="130.19" width="11.62" height="11.62" rx="2.5" fill="#161b22"></rect>
