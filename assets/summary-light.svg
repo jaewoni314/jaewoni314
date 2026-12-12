@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="196" viewBox="0 0 420 196" fill="none" role="img" aria-labelledby="t d">
-<title id="t">최근 1년 기여 1,797회</title>
-<desc id="d">커밋 518, PR 166, 이슈 8, 활동한 날 99일</desc>
+<title id="t">최근 1년 기여 1,798회</title>
+<desc id="d">커밋 519, PR 166, 이슈 8, 활동한 날 100일</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -20,7 +20,7 @@
 <rect x="0.5" y="0.5" width="419" height="195" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="36" class="label">CONTRIBUTIONS</text>
 <text x="396" y="36" text-anchor="end" class="note">최근 1년</text>
-<text x="22" y="92" class="fg fade" font-size="46" font-weight="700" letter-spacing="-1">1,797</text>
+<text x="22" y="92" class="fg fade" font-size="46" font-weight="700" letter-spacing="-1">1,798</text>
 <text x="24" y="114" class="note">contributions</text>
 <rect class="rise" x="193.08" y="98" width="11" height="2" rx="2" fill="#ebedf0" style="animation-delay:0ms"><title>2026-01: 0</title></rect>
 <text x="198.58" y="114" text-anchor="middle" class="faint" font-size="9.5">1</text>
@@ -44,10 +44,10 @@
 <text x="353.08" y="114" text-anchor="middle" class="faint" font-size="9.5">10</text>
 <rect class="rise" x="364.75" y="46" width="11" height="54" rx="2" fill="#216e39" style="animation-delay:450ms"><title>2026-11: 899</title></rect>
 <text x="370.25" y="114" text-anchor="middle" class="faint" font-size="9.5">11</text>
-<rect class="rise" x="381.92" y="97" width="11" height="3" rx="2" fill="#9be9a8" style="animation-delay:495ms"><title>2026-12: 32</title></rect>
+<rect class="rise" x="381.92" y="97" width="11" height="3" rx="2" fill="#9be9a8" style="animation-delay:495ms"><title>2026-12: 33</title></rect>
 <text x="387.42" y="114" text-anchor="middle" class="faint" font-size="9.5">12</text>
 <line x1="24" y1="132.5" x2="396" y2="132.5" stroke="#d1d9e0"/>
-<text x="24" y="162" class="fg" font-size="19" font-weight="700">518</text>
+<text x="24" y="162" class="fg" font-size="19" font-weight="700">519</text>
 <text x="24" y="180" class="note">커밋</text>
 <text x="117" y="162" class="fg" font-size="19" font-weight="700">166</text>
 <text x="117" y="180" class="note">PR</text>
