@@ -245,11 +245,39 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="2000">
+
+### OmokGame
+
+**폭죽이 터지는 특별한 오목 게임, 오목조목**<br>
+<sub>2025.10 – 2025.12 · 객체지향언어2 2인 프로젝트 · 데스크톱</sub>
+
+<p align="center">
+  <img src="assets/omok/start.png" width="47%" alt="OmokGame 시작 화면">
+  <img src="assets/omok/win.png" width="47%" alt="OmokGame 승리 폭죽 연출">
+  <img src="assets/omok/ai.png" width="47%" alt="OmokGame AI 대전 (다크 테마)">
+  <img src="assets/omok/replay.png" width="47%" alt="OmokGame 리플레이">
+</p>
+
+- **AI 대전** — `OmokAI` 인터페이스로 난이도 3단계를 나누고, 상 난이도는 미니맥스와 알파베타 가지치기로 세 수 앞까지 탐색
+- **대국** — 2인 대전, 턴당 30초 제한, 무르기 · 다시하기, 일시정지, 진행 중인 대국 저장 · 불러오기
+- **연출** — 3목 · 4목 콤보 이펙트와 승리 폭죽 애니메이션, 클래식 · 모던 · 다크 테마
+- **기록** — 끝난 대국을 자동 저장해 한 수씩 넘겨 보거나 자동 재생하는 리플레이, 승수 · 연승 랭킹과 업적
+
+`Java` `Swing` `AWT`
+
+[저장소](https://github.com/jaewoni314/OmokGame)
+
+</td>
+  </tr>
+</table>
+
 **그 밖에**
 
 - [UMCine](https://github.com/HSU-Makeus-Challenge-11th/Web_C) — UMC 11기 Web 스터디에서 매주 쌓아 가는 풀스택 영화 서비스. 영화 목록 · 검색 · 상세와 회원 · 평점 API, JWT 로그인 · `React` `Next.js` `TanStack Query` `NestJS` `TypeORM` `MySQL`
 - [CineSearch](https://umc-final-vercel.vercel.app) — TMDB 영화 검색 · 필터 앱, Vercel 배포 · `React` `TypeScript`
-- [OmokGame](https://github.com/jaewoni314/OmokGame) — AI 대전(난이도 3단계) · 리플레이 · 업적이 있는 오목 · `Java` `Swing`
 
 ## Activity
 
