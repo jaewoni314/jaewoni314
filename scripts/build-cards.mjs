@@ -19,7 +19,7 @@ const REPO_LABELS = {
   'PicTree-UMC/PicTree-Frontend': 'PicTree · Frontend',
   'HSU-Makeus-Challenge-11th/Web_C': 'UMC 11th · Web',
   'HSU-Makeus-Challenge-10th/Web': 'UMC 10th · Web',
-  'acylelli/Mobile-Programming': 'RouteAlarm · Android',
+  'acylelli/Mobile-Programming': 'RouteAlarm · KMP',
   'Jiin5906/CodeDiagram': 'CodeRefactor · Capstone',
 };
 

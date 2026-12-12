@@ -124,24 +124,25 @@
 ### RouteAlarm
 
 **도착 시간에서 거꾸로 계산하는 스마트 출발 알람**<br>
-<sub>2026.10 – 진행 중 · 4인 팀 · Android</sub>
+<sub>2026.10 – 2026.12 · 고급모바일프로그래밍 4인 팀 · Android · iOS 크로스 플랫폼</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/home.png" width="18%" alt="RouteAlarm 홈">
-  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/time.png" width="18%" alt="RouteAlarm 도착 시각 휠">
-  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/result.png" width="18%" alt="RouteAlarm 계산 미리보기">
-  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/alarms.png" width="18%" alt="RouteAlarm 알람 목록">
-  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/ringing.png" width="18%" alt="RouteAlarm 기상 알람">
+  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/home.png" width="18%" alt="RouteAlarm 홈 노선도 (Android)">
+  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/result.png" width="18%" alt="RouteAlarm 계산 미리보기 (Android)">
+  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/ringing.png" width="18%" alt="RouteAlarm 기상 알람 (Android)">
+  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/ios-timetable.png" width="18%" alt="RouteAlarm 학교 시간표 (iOS)">
+  <img src="https://raw.githubusercontent.com/acylelli/Mobile-Programming/main/docs/screenshots/ios-widget.png" width="18%" alt="RouteAlarm 홈 화면 위젯 (iOS)">
 </p>
 
-- **알람 계산** — 목표 도착 − 이동 − 여유 − 준비 = 기상 시각. 계산 · 조정 로직은 단위 테스트로 검증
-- **교통 재확인** — WorkManager 로 출발 전에 다시 확인하고, 지연되면 알람을 앞당기거나 변경을 추천
-- **Offline First** — 네트워크가 끊겨도 Room 캐시의 마지막 계산값으로 알람 유지, 재부팅 뒤에도 복구
-- **Compose 디자인 시스템** — 노선도형 홈, 아이폰식 휠 시간 입력, 컬러 테마 3종
+- **크로스 플랫폼** — 알람 계산 · 조정 · 공휴일 · 노선도 규칙은 Kotlin Multiplatform 공용 모듈 하나로, 화면은 Jetpack Compose 와 SwiftUI 로 같은 모양 · 같은 기능
+- **알람 계산** — 목표 도착 − 이동 − 여유 − 준비 = 기상 시각. 교통 지연 · 날씨 · 요일별 이동 시간까지 반영해 알람을 앞당기거나 변경을 추천
+- **시간표 · 캘린더 연동** — 시간표 사진을 기기 안에서 인식해 첫 수업에 맞춘 알람을 만들고, 캘린더 일정도 불러오기
+- **OS 기능** — 홈 화면 위젯, 지도 경로, 잠금 화면 기상 알람. Android 는 오프라인과 재부팅 뒤에도 알람 유지
+- **서버 · 테스트** — Express 프록시로 교통 · 장소 · 날씨 API 연결, 앱 · 공용 모듈 · 서버 자동 테스트 327개와 CI
 
-`Kotlin` `Jetpack Compose` `MVVM` `Hilt` `Room` `DataStore` `WorkManager`
+`Kotlin Multiplatform` `Jetpack Compose` `SwiftUI` `Ktor` `Hilt` `Room` `WorkManager` `Express`
 
-[저장소](https://github.com/acylelli/Mobile-Programming)
+[저장소](https://github.com/acylelli/Mobile-Programming) · [시연 영상](https://github.com/acylelli/Mobile-Programming#시연-영상-8분-실제-속도)
 
 </td>
   </tr>
@@ -154,7 +155,7 @@
 ### CodeRefactor
 
 **코드 의존성 시각화 & AI 리팩토링 가이드**<br>
-<sub>2026.09 – 2026.12 · 캡스톤 디자인 4인 팀 · 프론트엔드 담당</sub>
+<sub>2026.09 – 2026.12 · 기업연계 SW 캡스톤 디자인 4인 팀 · 프론트엔드 담당</sub>
 
 <p align="center">
   <img src="assets/coderefactor/graph.png" width="47%" alt="CodeRefactor 파일 의존성 그래프">
@@ -183,7 +184,7 @@
 ### WearCast
 
 **날씨에 맞춰 오늘 입을 옷을 골라 주는 코디 추천 앱**<br>
-<sub>2025-2학기 안드로이드 프로그래밍 프로젝트 · 2026.12 디자인 개편 · Android</sub>
+<sub>2025-2학기 안드로이드 프로그래밍 프로젝트 · Android</sub>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/main.png" width="18%" alt="WearCast 오늘 날씨와 추천 코디">
