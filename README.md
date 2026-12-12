@@ -1,11 +1,3 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" width="842" alt="Hello, I'm JAEWON KIM — GitHub 잔디 칸으로 쓴 이름">
-  </picture>
-</div>
-
 ## Tech Stack
 
 <table>
@@ -104,7 +96,15 @@
 ### PicTree App · Web
 
 **웹에서 시작한 PicTree 를 iOS · Android 앱으로**<br>
-<sub>2026.09 – 진행 중 · 비공개 저장소 · 프론트엔드</sub>
+<sub>2026.09 – 2026.12 · 비공개 저장소 · 프론트엔드</sub>
+
+<p align="center">
+  <img src="assets/pictree-app/explore.png" width="18%" alt="PicTree App 탐색">
+  <img src="assets/pictree-app/profile.png" width="18%" alt="PicTree App 마이">
+  <img src="assets/pictree-app/points.png" width="18%" alt="PicTree App 나무 포인트">
+  <img src="assets/pictree-app/diary.png" width="18%" alt="PicTree App 내 다이어리">
+  <img src="assets/pictree-app/settings.png" width="18%" alt="PicTree App 설정">
+</p>
 
 - **앱으로 옮기기** — 웹 화면을 Expo + React Native 로 옮기고, 새 디자인 시안에 맞춰 지도 · 기록 · 마이 · 설정 화면을 다시 구성
 - **서버 연결** — 이메일 로그인 · 회원가입 · 비밀번호 찾기, 내 정보 · 알림 설정 · 회원 탈퇴를 API 에 연결하고 푸시 토큰 등록 · 딥링크까지
@@ -233,5 +233,5 @@
 </div>
 
 <div align="center">
-  <sub>배너와 활동 카드는 이 저장소의 <a href="scripts/build-cards.mjs">스크립트</a>가 GitHub Actions 로 매일 새로 그립니다.</sub>
+  <sub>활동 카드는 이 저장소의 <a href="scripts/build-cards.mjs">스크립트</a>가 GitHub Actions 로 매일 새로 그립니다.</sub>
 </div>
