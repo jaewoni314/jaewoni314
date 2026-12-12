@@ -188,10 +188,39 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="2000">
+
+### WearCast
+
+**날씨에 맞춰 오늘 입을 옷을 골라 주는 코디 추천 앱**<br>
+<sub>2025-2학기 안드로이드 프로그래밍 프로젝트 · 2026.12 디자인 개편 · Android</sub>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/main.png" width="18%" alt="WearCast 오늘 날씨와 추천 코디">
+  <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/main_more.png" width="18%" alt="WearCast 챙길 것과 시간대별 옷차림">
+  <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/hourly.png" width="18%" alt="WearCast 시간별 예보">
+  <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/weekly.png" width="18%" alt="WearCast 주간 예보와 요일별 코디">
+  <img src="https://raw.githubusercontent.com/jaewoni314/weather-recommendation-app/master/docs/screenshots/search.png" width="18%" alt="WearCast 위치 검색">
+</p>
+
+- **코디 추천** — 기온 구간에 맞는 아우터 · 상의 · 하의 · 신발을 그림으로 보여 주고, 강수 확률 · 일교차 · 바람에 따라 챙길 것을 안내
+- **예보** — 3시간 간격 24시간 예보와 5일 주간 예보, 날짜를 누르면 펼쳐지는 요일별 코디
+- **위치** — 현재 위치 날씨, 지역 검색과 즐겨찾기(최대 10곳)
+- **화면** — Compose `Canvas` 로 그린 기온 곡선, 직접 만든 옷 · 날씨 벡터 그림, 크기에 따라 배치가 바뀌는 홈 화면 위젯
+
+`Kotlin` `Jetpack Compose` `MVVM` `Coroutines` `Retrofit` `OpenWeatherMap`
+
+[저장소](https://github.com/jaewoni314/weather-recommendation-app) · [시연 영상](https://github.com/jaewoni314/weather-recommendation-app#시연-영상)
+
+</td>
+  </tr>
+</table>
+
 **그 밖에**
 
-- [날씨 코디 추천](https://github.com/jaewoni314/weather-recommendation-app) — 날씨에 맞춰 옷차림을 추천하는 안드로이드 앱. 시간별 · 주간 예보와 홈 화면 위젯 · `Kotlin` `Jetpack Compose` `Retrofit`
-- [CineSearch](https://github.com/jaewoni314/umc-final-vercel) — TMDB 영화 검색 · 필터 앱, Vercel 배포 · `React` `TypeScript` · [Demo](https://umc-final-vercel.vercel.app)
+- [CineSearch](https://umc-final-vercel.vercel.app) — TMDB 영화 검색 · 필터 앱, Vercel 배포 · `React` `TypeScript`
 - [OmokGame](https://github.com/jaewoni314/OmokGame) — AI 대전(난이도 3단계) · 리플레이 · 업적이 있는 오목 · `Java` `Swing`
 
 ## Activity

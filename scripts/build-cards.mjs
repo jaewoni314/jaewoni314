@@ -432,12 +432,34 @@ function renderProjects(t, data) {
 
 // ───────────────────────── GitHub 데이터 ─────────────────────────
 
+const MAX_ATTEMPTS = 5;
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** GitHub 이 잠깐 응답하지 못할 때(네트워크 오류 · 429 · 5xx)는 간격을 늘려 가며 다시 요청한다. */
+async function fetchWithRetry(url, options) {
+  for (let attempt = 1; ; attempt++) {
+    let reason;
+    try {
+      const response = await fetch(url, { ...options, signal: AbortSignal.timeout(30_000) });
+      const retryable = response.status === 429 || response.status >= 500;
+      if (!retryable || attempt === MAX_ATTEMPTS) return response;
+      reason = response.status;
+    } catch (error) {
+      if (attempt === MAX_ATTEMPTS) throw error;
+      reason = error.message;
+    }
+    const seconds = 2 ** attempt;
+    console.warn(`GitHub API 응답 실패 (${reason}) · ${seconds}초 뒤 다시 시도 (${attempt}/${MAX_ATTEMPTS - 1})`);
+    await sleep(seconds * 1000);
+  }
+}
+
 async function graphql(query, variables) {
   const token = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
   if (!token) {
     throw new Error('GITHUB_TOKEN 이 없습니다. 예: GITHUB_TOKEN=$(gh auth token) node scripts/build-cards.mjs');
   }
-  const response = await fetch('https://api.github.com/graphql', {
+  const response = await fetchWithRetry('https://api.github.com/graphql', {
     method: 'POST',
     headers: {
       authorization: `bearer ${token}`,
