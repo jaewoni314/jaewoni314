@@ -217,7 +217,7 @@
 
 **그 밖에**
 
-- [UMCine](https://github.com/HSU-Makeus-Challenge-11th/Web_C) — UMC 11기 Web 스터디에서 매주 쌓아 가는 풀스택 영화 서비스. 영화 목록 · 검색 · 상세와 회원 · 평점 API, JWT 로그인 · `React` `TanStack Query` `NestJS` `TypeORM` `MySQL`
+- [UMCine](https://github.com/HSU-Makeus-Challenge-11th/Web_C) — UMC 11기 Web 스터디에서 매주 쌓아 가는 풀스택 영화 서비스. 영화 목록 · 검색 · 상세와 회원 · 평점 API, JWT 로그인 · `React` `Next.js` `TanStack Query` `NestJS` `TypeORM` `MySQL`
 - [CineSearch](https://umc-final-vercel.vercel.app) — TMDB 영화 검색 · 필터 앱, Vercel 배포 · `React` `TypeScript`
 - [OmokGame](https://github.com/jaewoni314/OmokGame) — AI 대전(난이도 3단계) · 리플레이 · 업적이 있는 오목 · `Java` `Swing`
 
