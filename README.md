@@ -189,6 +189,35 @@
   <tr>
     <td width="2000">
 
+### BlockNet
+
+**외부 라이브러리 없이 Java 로 만든 3D 멀티플레이 블록 게임**<br>
+<sub>2026.10 – 2026.12 · 네트워크프로그래밍 2인 프로젝트 · 서버 담당 · 비공개 저장소</sub>
+
+<p align="center">
+  <img src="assets/blocknet/build.png" width="47%" alt="BlockNet 함께 집 짓기와 채팅">
+  <img src="assets/blocknet/combat.png" width="47%" alt="BlockNet 좀비 전투와 점수판">
+  <img src="assets/blocknet/craft.png" width="47%" alt="BlockNet 제작 창">
+  <img src="assets/blocknet/trade.png" width="47%" alt="BlockNet 플레이어끼리 거래">
+</p>
+
+- **게임** — TCP 소켓으로 접속해 함께 블록을 짓고, 좀비와 싸우고, 채팅 · 제작 · 물물 교환까지. 화면은 직접 만든 레이캐스팅 렌더러로 그리기
+- **서버 구조** — 연결마다 수신 · 송신 스레드와 보내기 큐를 두고, 게임 상태는 초당 20틱 게임 루프 한 곳에서만 바꿔 동시 수정 문제를 차단
+- **서버 판정** — 블록 설치 · 공격 거리 · 쿨타임 · 거래 개수를 모두 서버가 검증하고 결과만 전송. 잘못된 요청은 체크 예외로 거부
+- **몬스터 · 전투** — 좀비 생성과 추적 AI(충돌 · 점프 · 넉백 · 겹침 방지), 피해 · 사망 · 부활 · 점수 처리
+- **물물 교환** — 요청 → 수락 → 내놓기 → 양쪽 확인. 내용이 바뀌면 확인을 풀고, 교환 직전에 거리와 개수를 다시 확인
+- **문제 해결** — 틱이 50ms 를 넘으면 요청이 처리되지 않던 게임 루프를 고치고, 채팅이 몰리면 정상 접속까지 끊기던 보내기 큐를 개선
+
+`Java` `TCP Socket` `Multithreading` `Swing` `AWT`
+
+</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="2000">
+
 ### WearCast
 
 **날씨에 맞춰 오늘 입을 옷을 골라 주는 코디 추천 앱**<br>
