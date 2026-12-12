@@ -14,12 +14,6 @@ import { mkdir, writeFile } from 'node:fs/promises';
 
 const LOGIN = process.env.PROFILE_LOGIN ?? 'jaewoni314';
 
-const HERO = {
-  text: 'JAEWON KIM',
-  top: "Hello, I'm",
-  bottom: 'Frontend Developer · React · TypeScript · Kotlin',
-};
-
 /** 저장소 이름 대신 보여줄 이름. 없으면 저장소 이름을 그대로 쓴다. */
 const REPO_LABELS = {
   'PicTree-UMC/PicTree-Frontend': 'PicTree · Frontend',
@@ -77,23 +71,6 @@ const px = (v) => String(Math.round(v * 100) / 100);
 
 const num = (v) => v.toLocaleString('en-US');
 
-/** 같은 입력이면 늘 같은 난수열을 주는 생성기. 결과 파일이 실행할 때마다 달라지지 않게 한다. */
-function seededRandom(seedText) {
-  let h = 1779033703 ^ seedText.length;
-  for (let i = 0; i < seedText.length; i++) {
-    h = Math.imul(h ^ seedText.charCodeAt(i), 3432918353);
-    h = (h << 13) | (h >>> 19);
-  }
-  let a = h >>> 0;
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0;
-    let t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
 /** 값이 최댓값에 견줘 얼마나 큰지를 잔디 단계(0~4)로 바꾼다. 작은 값도 보이도록 제곱근 눈금을 쓴다. */
 function grassLevel(value, max) {
   if (value <= 0 || max <= 0) return 0;
@@ -147,106 +124,6 @@ function legend(t, right, y) {
   });
   out += `<text x="${px(boxesLeft - 6)}" y="${px(y)}" text-anchor="end" class="faint" font-size="11.5">Less</text>\n`;
   return out;
-}
-
-// ───────────────────────── 히어로: 잔디로 쓴 이름 ─────────────────────────
-
-/** 5×7 도트 글꼴. '#' 이 켜진 칸. */
-const GLYPHS = {
-  A: ['.###.', '#...#', '#...#', '#####', '#...#', '#...#', '#...#'],
-  E: ['#####', '#....', '#....', '####.', '#....', '#....', '#####'],
-  I: ['###', '.#.', '.#.', '.#.', '.#.', '.#.', '###'],
-  J: ['..###', '...#.', '...#.', '...#.', '...#.', '#..#.', '.##..'],
-  K: ['#...#', '#..#.', '#.#..', '##...', '#.#..', '#..#.', '#...#'],
-  M: ['#...#', '##.##', '#.#.#', '#.#.#', '#...#', '#...#', '#...#'],
-  N: ['#...#', '##..#', '##..#', '#.#.#', '#..##', '#..##', '#...#'],
-  O: ['.###.', '#...#', '#...#', '#...#', '#...#', '#...#', '.###.'],
-  W: ['#...#', '#...#', '#...#', '#.#.#', '#.#.#', '##.##', '#...#'],
-};
-
-const HERO_ROWS = 7;
-const LETTER_GAP = 2; // 글자 사이 빈 열
-const WORD_GAP = 5; // 낱말 사이 빈 열
-const SIDE_PAD = 1; // 양 끝 빈 열
-
-/** 켜질 칸의 위치를 정한다. 반환: { cols, lit: Set('열,행') } */
-function layoutHero(text) {
-  const lit = new Set();
-  let col = SIDE_PAD;
-  text
-    .toUpperCase()
-    .split(/\s+/)
-    .forEach((word, wordIndex) => {
-      if (wordIndex > 0) col += WORD_GAP - LETTER_GAP;
-      for (const ch of word) {
-        const glyph = GLYPHS[ch];
-        if (!glyph) throw new Error(`도트 글꼴에 '${ch}' 가 없습니다. GLYPHS 에 추가해 주세요.`);
-        glyph.forEach((line, row) => {
-          [...line].forEach((mark, dx) => {
-            if (mark === '#') lit.add(`${col + dx},${row}`);
-          });
-        });
-        col += glyph[0].length + LETTER_GAP;
-      }
-    });
-  return { cols: col - LETTER_GAP + SIDE_PAD, lit };
-}
-
-function renderHero(t) {
-  const width = 880;
-  const height = 196;
-  const pitch = 13;
-  const size = 10;
-  const { cols, lit } = layoutHero(HERO.text);
-  const gridWidth = cols * pitch - (pitch - size);
-  if (gridWidth > width - 32) throw new Error(`히어로 문구가 너무 깁니다 (${cols}열). HERO.text 를 줄여 주세요.`);
-  const x0 = (width - gridWidth) / 2;
-  const y0 = 54;
-  const right = x0 + gridWidth;
-  const random = seededRandom(`hero:${HERO.text}`);
-  const sweepMs = 16; // 글자가 왼쪽에서 오른쪽으로 켜지는 속도(열마다)
-
-  let cells = '';
-  for (let c = 0; c < cols; c++) {
-    for (let r = 0; r < HERO_ROWS; r++) {
-      const at = `x="${px(x0 + c * pitch)}" y="${px(y0 + r * pitch)}" width="${size}" height="${size}" rx="2.5"`;
-      if (lit.has(`${c},${r}`)) {
-        // 글자는 진한 두 단계만 섞어서, 잔디 느낌은 살리되 또렷하게 읽히게 한다.
-        const level = random() < 0.45 ? 3 : 4;
-        const delay = Math.round(c * sweepMs + random() * 180);
-        cells += `<rect class="on" ${at} fill="${t.grass[level]}" style="animation-delay:${delay}ms"/>\n`;
-      } else if (random() < 0.05) {
-        // 빈 칸 가운데 몇 개는 가끔 연하게 켜졌다 꺼진다.
-        cells += `<rect class="tw" ${at} fill="${t.grass[0]}" style="animation-delay:${Math.round(random() * 9000)}ms"/>\n`;
-      } else {
-        cells += `<rect ${at} fill="${t.grass[0]}"/>\n`;
-      }
-    }
-  }
-
-  const style = `${baseStyle(t)}
-  @keyframes on { from { fill: ${t.grass[0]}; } }
-  @keyframes twinkle { 0%, 72%, 100% { fill: ${t.grass[0]}; } 80%, 92% { fill: ${t.grass[1]}; } }
-  .on { animation: on 0.5s ease-out backwards; }
-  .tw { animation: twinkle 9s ease-in-out infinite backwards; }
-`;
-
-  return (
-    svgOpen({
-      width,
-      height,
-      title: `${HERO.top} ${HERO.text}`,
-      desc: `GitHub 잔디 칸으로 쓴 이름 ${HERO.text}. ${HERO.bottom}`,
-      style,
-    }) +
-    frame(t, width, height) +
-    `<text x="${px(x0)}" y="36" class="muted" font-size="15">${esc(HERO.top)}</text>\n` +
-    `<text x="${px(right)}" y="36" text-anchor="end" class="mono faint" font-size="12.5">@${esc(LOGIN)}</text>\n` +
-    cells +
-    `<text x="${px(x0)}" y="172" class="muted" font-size="13.5">${esc(HERO.bottom)}</text>\n` +
-    legend(t, right, 172) +
-    `</svg>\n`
-  );
 }
 
 // ───────────────────────── 카드 1: 최근 1년 요약 ─────────────────────────
@@ -637,7 +514,6 @@ async function main() {
   const data = await loadData();
   await mkdir(OUT_DIR, { recursive: true });
   const cards = {
-    hero: (t) => renderHero(t),
     summary: (t) => renderSummary(t, data),
     languages: (t) => renderLanguages(t, data),
     projects: (t) => renderProjects(t, data),

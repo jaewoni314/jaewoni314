@@ -1,6 +1,6 @@
 name: Update profile cards
 
-# README 의 배너와 활동 카드(assets/*.svg)를 최신 활동으로 다시 그린다.
+# README 의 활동 카드(assets/*.svg)를 최신 활동으로 다시 그린다.
 on:
   schedule:
     - cron: '17 21 * * *' # 매일 06:17 KST
