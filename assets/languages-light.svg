@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="196" viewBox="0 0 420 196" fill="none" role="img" aria-labelledby="t d">
 <title id="t">언어별 커밋 비율</title>
-<desc id="d">TypeScript 332, Kotlin 158, JavaScript 22, Python 6, Java 1</desc>
+<desc id="d">TypeScript 332, Kotlin 158, JavaScript 27, Python 6, Java 1</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -22,16 +22,16 @@
 <text x="396" y="36" text-anchor="end" class="note">저장소 주 언어 기준</text>
 <clipPath id="bar"><rect x="24" y="56" width="372" height="10" rx="5"/></clipPath>
 <g clip-path="url(#bar)"><g class="grow">
-<rect x="24" y="56" width="224.05" height="10" fill="#3178c6"><title>TypeScript: 332</title></rect>
-<rect x="250.05" y="56" width="108.72" height="10" fill="#A97BFF"><title>Kotlin: 158</title></rect>
-<rect x="360.78" y="56" width="18.58" height="10" fill="#f1e05a"><title>JavaScript: 22</title></rect>
-<rect x="381.36" y="56" width="7.98" height="10" fill="#3572A5"><title>Python: 6</title></rect>
+<rect x="24" y="56" width="221.95" height="10" fill="#3178c6"><title>TypeScript: 332</title></rect>
+<rect x="247.95" y="56" width="107.73" height="10" fill="#A97BFF"><title>Kotlin: 158</title></rect>
+<rect x="357.68" y="56" width="21.73" height="10" fill="#f1e05a"><title>JavaScript: 27</title></rect>
+<rect x="381.4" y="56" width="7.94" height="10" fill="#3572A5"><title>Python: 6</title></rect>
 <rect x="391.34" y="56" width="4.66" height="10" fill="#b07219"><title>Java: 1</title></rect>
 </g></g>
 <g class="fade" style="animation-delay:200ms">
 <circle cx="29" cy="95.5" r="5" fill="#3178c6"/>
 <text x="41" y="100" class="fg" font-size="13">TypeScript</text>
-<text x="198" y="100" text-anchor="end" class="muted" font-size="12">64%</text>
+<text x="198" y="100" text-anchor="end" class="muted" font-size="12">63%</text>
 </g>
 <g class="fade" style="animation-delay:270ms">
 <circle cx="227" cy="95.5" r="5" fill="#A97BFF"/>
@@ -41,12 +41,12 @@
 <g class="fade" style="animation-delay:340ms">
 <circle cx="29" cy="123.5" r="5" fill="#f1e05a"/>
 <text x="41" y="128" class="fg" font-size="13">JavaScript</text>
-<text x="198" y="128" text-anchor="end" class="muted" font-size="12">4.2%</text>
+<text x="198" y="128" text-anchor="end" class="muted" font-size="12">5.2%</text>
 </g>
 <g class="fade" style="animation-delay:410ms">
 <circle cx="227" cy="123.5" r="5" fill="#3572A5"/>
 <text x="239" y="128" class="fg" font-size="13">Python</text>
-<text x="396" y="128" text-anchor="end" class="muted" font-size="12">1.2%</text>
+<text x="396" y="128" text-anchor="end" class="muted" font-size="12">1.1%</text>
 </g>
 <g class="fade" style="animation-delay:480ms">
 <circle cx="29" cy="151.5" r="5" fill="#b07219"/>
