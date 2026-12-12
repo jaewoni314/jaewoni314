@@ -180,27 +180,6 @@
   <tr>
     <td width="2000">
 
-### UMCine
-
-**매주 한 겹씩 쌓아 가는 풀스택 영화 서비스**<br>
-<sub>2026.09 – 진행 중 · UMC 11기 Web 스터디</sub>
-
-- **Frontend** — TanStack Router 라우팅, TanStack Query 로 목록 · 검색 · 상세 요청 관리, Zustand 북마크
-- **Backend** — NestJS + TypeORM 회원 · 평점 API, JWT 로그인과 Guard, 전역 예외 필터
-- 로그인 응답 시간으로 가입 여부가 드러나지 않게 막는 것처럼, 미션 밖의 빈틈까지 챙기기
-
-`React` `TanStack Router` `TanStack Query` `NestJS` `TypeORM` `MySQL`
-
-[저장소](https://github.com/HSU-Makeus-Challenge-11th/Web_C)
-
-</td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="2000">
-
 ### WearCast
 
 **날씨에 맞춰 오늘 입을 옷을 골라 주는 코디 추천 앱**<br>
@@ -229,6 +208,7 @@
 
 **그 밖에**
 
+- [UMCine](https://github.com/HSU-Makeus-Challenge-11th/Web_C) — UMC 11기 Web 스터디에서 매주 쌓아 가는 풀스택 영화 서비스. 영화 목록 · 검색 · 상세와 회원 · 평점 API, JWT 로그인 · `React` `TanStack Query` `NestJS` `TypeORM` `MySQL`
 - [CineSearch](https://umc-final-vercel.vercel.app) — TMDB 영화 검색 · 필터 앱, Vercel 배포 · `React` `TypeScript`
 - [OmokGame](https://github.com/jaewoni314/OmokGame) — AI 대전(난이도 3단계) · 리플레이 · 업적이 있는 오목 · `Java` `Swing`
 
