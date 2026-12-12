@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" fill="none" role="img" aria-labelledby="t d">
 <title id="t">프로젝트별 주간 커밋</title>
-<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 152, UMC 11th · Web 79, UMC 10th · Web 28, jaewoni314 10</desc>
+<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 152, UMC 11th · Web 79, UMC 10th · Web 28, jaewoni314 14</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -243,8 +243,8 @@
 <rect class="fade" x="749" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#40c463" style="animation-delay:504ms"><title>2026-11-15 주: 9 commits</title></rect>
 <rect x="763.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#ebedf0"></rect>
 <rect x="777.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="791.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#9be9a8" style="animation-delay:546ms"><title>2026-12-06 주: 1 commits</title></rect>
-<text x="856" y="188.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">10</text>
+<rect class="fade" x="791.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#9be9a8" style="animation-delay:546ms"><title>2026-12-06 주: 5 commits</title></rect>
+<text x="856" y="188.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">14</text>
 <text x="24" y="219" class="faint" font-size="11.5">공개 저장소 기준</text>
 <text x="856" y="219" text-anchor="end" class="faint" font-size="11.5">More</text>
 <rect x="758" y="210" width="10" height="10" rx="2.5" fill="#ebedf0"/>
