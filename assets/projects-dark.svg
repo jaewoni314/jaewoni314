@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" fill="none" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" fill="none" role="img" aria-labelledby="t d">
 <title id="t">프로젝트별 주간 커밋</title>
-<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 152, UMC 11th · Web 79, UMC 10th · Web 28</desc>
+<desc id="d">PicTree · Frontend 225, RouteAlarm · Android 152, UMC 11th · Web 79, UMC 10th · Web 28, jaewoni314 10</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -17,7 +17,7 @@
   .grow { transform-box: fill-box; transform-origin: 0 50%; animation: grow 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect x="0.5" y="0.5" width="879" height="213" rx="10" fill="#0d1117" stroke="#3d444d"/>
+<rect x="0.5" y="0.5" width="879" height="237" rx="10" fill="#0d1117" stroke="#3d444d"/>
 <text x="24" y="36" class="label">COMMITS BY PROJECT</text>
 <text x="856" y="36" text-anchor="end" class="note">한 칸 = 한 주 · 최근 40주</text>
 <text x="236" y="64" class="faint" font-size="10.5">3월</text>
@@ -202,12 +202,55 @@
 <rect x="777.5" y="154.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
 <rect x="791.75" y="154.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
 <text x="856" y="164.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">28</text>
-<text x="24" y="195" class="faint" font-size="11.5">공개 저장소 기준</text>
-<text x="856" y="195" text-anchor="end" class="faint" font-size="11.5">More</text>
-<rect x="758" y="186" width="10" height="10" rx="2.5" fill="#161b22"/>
-<rect x="771" y="186" width="10" height="10" rx="2.5" fill="#0e4429"/>
-<rect x="784" y="186" width="10" height="10" rx="2.5" fill="#006d32"/>
-<rect x="797" y="186" width="10" height="10" rx="2.5" fill="#26a641"/>
-<rect x="810" y="186" width="10" height="10" rx="2.5" fill="#39d353"/>
-<text x="752" y="195" text-anchor="end" class="faint" font-size="11.5">Less</text>
+<circle cx="29" cy="184" r="5" fill="#f1e05a"/>
+<text x="42" y="188.5" class="fg" font-size="13">jaewoni314</text>
+<rect x="236" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="250.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="264.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="278.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="293" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="307.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="321.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="335.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="350" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="364.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="378.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="392.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="407" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="421.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="435.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="449.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="464" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="478.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="492.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="506.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="521" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="535.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="549.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="563.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="578" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="592.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="606.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="620.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="635" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="649.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="663.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="677.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="692" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="706.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="720.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="734.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect class="fade" x="749" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#006d32" style="animation-delay:504ms"><title>2026-11-15 주: 9 commits</title></rect>
+<rect x="763.25" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect x="777.5" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#161b22"></rect>
+<rect class="fade" x="791.75" y="178.38" width="11.25" height="11.25" rx="2.5" fill="#0e4429" style="animation-delay:546ms"><title>2026-12-06 주: 1 commits</title></rect>
+<text x="856" y="188.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">10</text>
+<text x="24" y="219" class="faint" font-size="11.5">공개 저장소 기준</text>
+<text x="856" y="219" text-anchor="end" class="faint" font-size="11.5">More</text>
+<rect x="758" y="210" width="10" height="10" rx="2.5" fill="#161b22"/>
+<rect x="771" y="210" width="10" height="10" rx="2.5" fill="#0e4429"/>
+<rect x="784" y="210" width="10" height="10" rx="2.5" fill="#006d32"/>
+<rect x="797" y="210" width="10" height="10" rx="2.5" fill="#26a641"/>
+<rect x="810" y="210" width="10" height="10" rx="2.5" fill="#39d353"/>
+<text x="752" y="219" text-anchor="end" class="faint" font-size="11.5">Less</text>
 </svg>
