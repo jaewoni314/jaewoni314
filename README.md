@@ -156,10 +156,19 @@
 **코드 의존성 시각화 & AI 리팩토링 가이드**<br>
 <sub>2026.09 – 2026.12 · 캡스톤 디자인 4인 팀 · 프론트엔드 담당</sub>
 
-- 대규모 코드의 의존 관계를 브라우저에서 그래프로 보여 주고, 결합도 지표로 위험한 곳을 짚어 주는 웹 도구
-- Cytoscape.js 인터랙티브 캔버스 렌더러와 노드 스타일링, 다크 테마 디자인 시스템, 뷰 제어 컨트롤러
+<p align="center">
+  <img src="assets/coderefactor/graph.png" width="47%" alt="CodeRefactor 파일 의존성 그래프">
+  <img src="assets/coderefactor/hazard.png" width="47%" alt="CodeRefactor 위험 파일 순위와 연결 관계">
+  <img src="assets/coderefactor/ai-insight.png" width="47%" alt="CodeRefactor AI 리팩토링 제안">
+  <img src="assets/coderefactor/ai-function.png" width="47%" alt="CodeRefactor 함수 단위 AI 해설">
+</p>
 
-`JavaScript` `Cytoscape.js` `Node.js` `Tree-sitter`
+- **구조 그래프** — GitHub 주소만 넣으면 파일과 참조 관계를 그래프 한 장으로. 원이 클수록 긴 코드, 붉을수록 위험한 파일
+- **위험 파일 순위** — 결합도 지표로 먼저 고칠 파일을 순서대로 보여 주고, 누르면 연결된 파일과 원본 코드로 이동
+- **AI 처방 · 해설** — 위험한 파일의 문제 · 분리 대상 · 리팩토링 방향을 정리하고, 함수가 하는 일을 설명
+- **맡은 일** — Cytoscape.js 캔버스 렌더러와 노드 · 연결선 스타일링, 라이트 고대비 디자인 시스템, 뷰 제어, Docker 패키징
+
+`JavaScript` `Cytoscape.js` `Node.js` `Tree-sitter` `Claude API` `Docker`
 
 [저장소](https://github.com/Jiin5906/CodeDiagram)
 
