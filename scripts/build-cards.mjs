@@ -23,6 +23,9 @@ const REPO_LABELS = {
   'Jiin5906/CodeDiagram': 'CodeRefactor · Capstone',
 };
 
+/** 프로젝트별 잔디에 그리지 않을 저장소. 프로필 README 저장소는 프로젝트가 아니라서 뺀다. */
+const HIDDEN_PROJECTS = new Set([`${LOGIN}/${LOGIN}`]);
+
 const MAX_PROJECTS = 6; // 프로젝트별 잔디에 그릴 저장소 수 (최대)
 const MIN_PROJECT_COMMITS = 10; // 최근 1년 커밋이 이보다 적은 저장소는 프로젝트별 잔디에서 뺀다
 const MAX_LABEL_LENGTH = 26; // 이보다 긴 저장소 이름은 말줄임표로 줄인다
@@ -470,8 +473,9 @@ async function loadData() {
   const weekIndexByDate = new Map();
   calendarWeeks.forEach((week, i) => week.contributionDays.forEach((d) => weekIndexByDate.set(d.date, i)));
   // 커밋이 어느 정도 쌓인 저장소만 고른다. 그런 저장소가 거의 없으면 위에서 셋을 그냥 보여준다.
-  const busy = ranked.filter((repo) => repo.commits >= MIN_PROJECT_COMMITS);
-  const chosen = (busy.length >= 3 ? busy : ranked.slice(0, 3)).slice(0, MAX_PROJECTS);
+  const candidates = ranked.filter((repo) => !HIDDEN_PROJECTS.has(repo.id));
+  const busy = candidates.filter((repo) => repo.commits >= MIN_PROJECT_COMMITS);
+  const chosen = (busy.length >= 3 ? busy : candidates.slice(0, 3)).slice(0, MAX_PROJECTS);
   const projects = chosen.map((repo) => {
     const weekly = new Array(calendarWeeks.length).fill(0);
     for (const [date, count] of repo.byDate) {

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="238" viewBox="0 0 880 238" fill="none" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="214" viewBox="0 0 880 214" fill="none" role="img" aria-labelledby="t d">
 <title id="t">프로젝트별 주간 커밋</title>
-<desc id="d">PicTree · Frontend 225, RouteAlarm · KMP 152, UMC 11th · Web 79, UMC 10th · Web 28, jaewoni314 20</desc>
+<desc id="d">PicTree · Frontend 225, RouteAlarm · KMP 152, UMC 11th · Web 79, UMC 10th · Web 28</desc>
 <style>
   text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', Helvetica, Arial, sans-serif; }
   .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -17,7 +17,7 @@
   .grow { transform-box: fill-box; transform-origin: 0 50%; animation: grow 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) backwards; }
   @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
 </style>
-<rect x="0.5" y="0.5" width="879" height="237" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="0.5" y="0.5" width="879" height="213" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="36" class="label">COMMITS BY PROJECT</text>
 <text x="856" y="36" text-anchor="end" class="note">한 칸 = 한 주 · 최근 41주</text>
 <text x="236" y="64" class="faint" font-size="10.5">3월</text>
@@ -206,56 +206,12 @@
 <rect x="778.2" y="154.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
 <rect x="792.1" y="154.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
 <text x="856" y="164.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">28</text>
-<circle cx="29" cy="184" r="5" fill="#f1e05a"/>
-<text x="42" y="188.5" class="fg" font-size="13">jaewoni314</text>
-<rect x="236" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="249.9" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="263.8" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="277.71" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="291.61" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="305.51" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="319.41" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="333.32" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="347.22" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="361.12" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="375.02" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="388.93" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="402.83" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="416.73" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="430.63" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="444.54" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="458.44" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="472.34" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="486.24" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="500.15" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="514.05" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="527.95" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="541.85" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="555.76" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="569.66" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="583.56" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="597.46" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="611.37" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="625.27" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="639.17" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="653.07" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="666.98" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="680.88" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="694.78" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="708.68" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="722.59" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="736.49" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#40c463" style="animation-delay:504ms"><title>2026-11-15 주: 9 commits</title></rect>
-<rect x="750.39" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect x="764.29" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<rect class="fade" x="778.2" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#40c463" style="animation-delay:546ms"><title>2026-12-06 주: 11 commits</title></rect>
-<rect x="792.1" y="178.55" width="10.9" height="10.9" rx="2.5" fill="#ebedf0"></rect>
-<text x="856" y="188.5" text-anchor="end" class="mono fg" font-size="13" font-weight="600">20</text>
-<text x="24" y="219" class="faint" font-size="11.5">공개 저장소 기준</text>
-<text x="856" y="219" text-anchor="end" class="faint" font-size="11.5">More</text>
-<rect x="758" y="210" width="10" height="10" rx="2.5" fill="#ebedf0"/>
-<rect x="771" y="210" width="10" height="10" rx="2.5" fill="#9be9a8"/>
-<rect x="784" y="210" width="10" height="10" rx="2.5" fill="#40c463"/>
-<rect x="797" y="210" width="10" height="10" rx="2.5" fill="#30a14e"/>
-<rect x="810" y="210" width="10" height="10" rx="2.5" fill="#216e39"/>
-<text x="752" y="219" text-anchor="end" class="faint" font-size="11.5">Less</text>
+<text x="24" y="195" class="faint" font-size="11.5">공개 저장소 기준</text>
+<text x="856" y="195" text-anchor="end" class="faint" font-size="11.5">More</text>
+<rect x="758" y="186" width="10" height="10" rx="2.5" fill="#ebedf0"/>
+<rect x="771" y="186" width="10" height="10" rx="2.5" fill="#9be9a8"/>
+<rect x="784" y="186" width="10" height="10" rx="2.5" fill="#40c463"/>
+<rect x="797" y="186" width="10" height="10" rx="2.5" fill="#30a14e"/>
+<rect x="810" y="186" width="10" height="10" rx="2.5" fill="#216e39"/>
+<text x="752" y="195" text-anchor="end" class="faint" font-size="11.5">Less</text>
 </svg>
