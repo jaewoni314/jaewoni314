@@ -274,6 +274,37 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="2000">
+
+### Study Focus Monitor
+
+**라즈베리파이와 YOLO로 만든 공부 집중 모니터링 시스템**<br>
+<sub>2025-2학기 모바일 & 스마트시스템 미니 프로젝트 · Raspberry Pi 4B</sub>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jaewoni314/study-focus-monitor/main/docs/images/status-focused.png" width="47%" alt="Study Focus Monitor 집중 상태">
+  <img src="https://raw.githubusercontent.com/jaewoni314/study-focus-monitor/main/docs/images/status-rest.png" width="47%" alt="Study Focus Monitor 휴식 상태">
+  <img src="https://raw.githubusercontent.com/jaewoni314/study-focus-monitor/main/docs/images/status-distracted.png" width="47%" alt="Study Focus Monitor 스마트폰 사용 경고">
+  <img src="https://raw.githubusercontent.com/jaewoni314/study-focus-monitor/main/docs/images/status-absent.png" width="47%" alt="Study Focus Monitor 자리 비움 상태">
+</p>
+
+- **상태 판단** — YOLOv4-tiny 로 사람 · 책 · 노트북 · 스마트폰을 감지하고, 초음파 센서의 거리와 합쳐 집중 · 휴식 · 방해 · 자리 비움을 구분
+- **알림** — 상태마다 다른 LED 표시. 스마트폰을 5초 넘게 보거나 적정 거리(30–50cm)를 3초 넘게 벗어나면 스피커로 경고
+- **웹 대시보드** — 감지 영상, 집중 시간, 거리 · 온습도와 최근 변화 그래프를 1초마다 갱신
+- **흔들림 방지** — 책 · 노트북 · 스마트폰이 잠깐 안 보여도 3초 동안은 감지된 것으로 처리해 상태가 자주 바뀌지 않게 유지
+
+<sub>화면 속 인물은 개인정보 보호를 위해 무료 라이선스 영상(Pexels)으로 대체했습니다.</sub>
+
+`Python` `OpenCV` `YOLOv4-tiny` `Flask` `MQTT` `Raspberry Pi` `Chart.js`
+
+[저장소](https://github.com/jaewoni314/study-focus-monitor) · [시연 영상](https://github.com/jaewoni314/study-focus-monitor#시연-영상)
+
+</td>
+  </tr>
+</table>
+
 **그 밖에**
 
 - [UMCine](https://github.com/HSU-Makeus-Challenge-11th/Web_C) — UMC 11기 Web 스터디에서 매주 쌓아 가는 풀스택 영화 서비스. 영화 목록 · 검색 · 상세와 회원 · 평점 API, JWT 로그인 · `React` `Next.js` `TanStack Query` `NestJS` `TypeORM` `MySQL`
